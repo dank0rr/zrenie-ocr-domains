@@ -9,5 +9,12 @@
   "test_replayed": 35,
   "original_images_downloaded_in_case4": false,
   "network_downloader_live_test": false,
-  "zip_random_access_mock_test": true
+  "zip_random_access_mock_test": true,
+  "github_actions": {
+    "run_id": 46842915227,
+    "url": "https://github.com/dank0rr/zrenie-ocr-domains/actions/runs/46842915227",
+    "status": "completed",
+    "conclusion": "success",
+    "source_commit": "f4e7646f751796c346ac36ea47153e4b48aa8ba5"
+  }
 }
