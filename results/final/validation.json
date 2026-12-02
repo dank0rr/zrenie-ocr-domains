@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "unit_tests": 11,
+  "unit_tests_passed": true,
+  "experiments_repeated": 80,
+  "all_experiment_metrics_match_atol": 1e-12,
+  "max_metric_difference": 0,
+  "final_retrained_weights_identical": true,
+  "test_replayed": 35,
+  "original_images_downloaded_in_case4": false,
+  "network_downloader_live_test": false,
+  "zip_random_access_mock_test": true
+}

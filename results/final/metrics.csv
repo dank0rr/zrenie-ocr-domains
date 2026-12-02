@@ -1,0 +1,2 @@
+﻿model,split,n,correct,accuracy,macro_f1,balanced_accuracy,log_loss,brier
+E07_seed42,test,35,34,0.9714285714285714,0.9622222222222223,0.95,0.993615300421956,0.05821913928952189

@@ -1,0 +1,8 @@
+{
+  "real_images": 240,
+  "all_source_sha256_verified": true,
+  "identical_features_after_second_decode": true,
+  "identical_predictions_after_second_decode": true,
+  "identical_weights_after_retraining": true,
+  "date": "2026-12-02"
+}

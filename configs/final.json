@@ -1,0 +1,20 @@
+{
+  "feature_set": "all",
+  "l2": 0.0001,
+  "learning_rate": 0.1,
+  "standardize": true,
+  "class_weight": "none",
+  "max_epochs": 1500,
+  "patience": 100,
+  "min_delta": 1e-06,
+  "id": "E07",
+  "name": "Р‘РѕР»СЊС€Р°СЏ СЃРєРѕСЂРѕСЃС‚СЊ РѕР±СѓС‡РµРЅРёСЏ",
+  "seed": 42,
+  "training_rows": 169,
+  "validation_rows": 36,
+  "test_rows": 35,
+  "retrain_on_train_plus_validation": false,
+  "selection_provenance": "results/case3/selection_validation_only.json",
+  "data_sha256": "8accb64248b009e2abe9d0197f7c8fafa04a101b19b50c9e5c86156a32509697",
+  "checkpoint_sha256": "1cced5b65d67b389841e2011b9594dfa1d70616f860e33d8ac2664b216ead824"
+}

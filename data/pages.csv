@@ -1,0 +1,241 @@
+path,domain,group_id,source_member,sha256,width,height,mode,split
+images/YAT19/0000.jpg,YAT19,images 0/00083_11_692_0_-_89_100828625.jpg,images 0/00083_11_692_0_-_89_100828625.jpg,77e88d2cadd8a80528291d1301e04159a5f9354dea07e93ca958eac3aa56563f,3500,2797,RGB,train
+images/YAT19/0001.jpg,YAT19,images 0/00042_88_676_0_-_18_84943365.jpg,images 0/00042_88_676_0_-_18_84943365.jpg,df72ce37de424e39d7ada158b4743cde15e05aa38196ad91f1d953e460f6ec2b,2387,3438,RGB,train
+images/YAT19/0002.jpg,YAT19,images 0/00038_72_1386_0_-_18_22808109.jpg,images 0/00038_72_1386_0_-_18_22808109.jpg,327f3b93fc34a9b7938498919d1d0325fd13f8a506d1fe0a5f53a7f5b861e71a,3500,2900,RGB,train
+images/YAT19/0003.jpg,YAT19,images 0/00236_4_12_0_1.3_12_5519336.jpg,images 0/00236_4_12_0_1.3_12_5519336.jpg,a5a37e6e8f7b47f8b9aea779b59fa7edc10ad719c1210d887b9769b22dc72600,3500,2588,RGB,train
+images/YAT19/0004.jpg,YAT19,images 0/00055_88_732_0_-_10_23702871.jpg,images 0/00055_88_732_0_-_10_23702871.jpg,889c9a537c2c210dbe084cc67b7c879d800d10299c80a1a7374285573414a8e2,2427,3440,RGB,train
+images/YAT19/0005.jpg,YAT19,images 0/00041_88_708_0_-_19_23745319.jpg,images 0/00041_88_708_0_-_19_23745319.jpg,69aeb8e7dd1af9681bb5aa622f7769546b4ba3565b06487b6193820b56301f37,3500,2758,RGB,train
+images/YAT19/0006.jpg,YAT19,images 0/00147_11_692_0_-_48_6695936.jpg,images 0/00147_11_692_0_-_48_6695936.jpg,0e8331e55b7d77f7bbd04e7e7a4760d74ac5ab33f85bd9e79f6179c6740532dc,3500,2631,L,train
+images/YAT19/0007.jpg,YAT19,images 0/00390_62_127_0_-_18_104120254.jpg,images 0/00390_62_127_0_-_18_104120254.jpg,b3816370a4826176e56cc93c260f841d347c2ef4d85d03827002f8a89a51e498,3500,3075,RGB,train
+images/YAT19/0008.jpg,YAT19,images 0/00117_4_6_0_9.5_3320_72324796.jpg,images 0/00117_4_6_0_9.5_3320_72324796.jpg,dede0e49c4857779656a255debb3ff5bb1fc219da02d28fe84e97a8a9e4c6a08,3500,2838,RGB,train
+images/YAT19/0009.jpg,YAT19,images 0/00027_4_12_0_1.3_40_5524304.jpg,images 0/00027_4_12_0_1.3_40_5524304.jpg,b2dca06edca6f6d3296e73219fa1ef8ff23c303594f19040cd187e7c40034b31,3500,2549,RGB,train
+images/YAT19/0010.jpg,YAT19,images 0/00666_4_12_0_1.3_38_5525434.jpg,images 0/00666_4_12_0_1.3_38_5525434.jpg,b227f04c2c5e5aa3493b090be6063609c16fb4ece7e08174a70f3cf85a1dbd56,3500,2547,RGB,train
+images/YAT19/0011.jpg,YAT19,images 0/00104_48_301_0_-_11_13546713.jpg,images 0/00104_48_301_0_-_11_13546713.jpg,a3fb3f34260aef61d0befb2fde632da89bb44df7e98b887ede0aed576fd7943d,2332,3435,RGB,train
+images/YAT19/0012.jpg,YAT19,images 0/00030_8_56_0_2_203_38388150.jpg,images 0/00030_8_56_0_2_203_38388150.jpg,a9e4ddb2dc630d67f3b637b2417244cf4074c1527266e920ad97b57fee4a5cdf,3500,2538,RGB,train
+images/YAT19/0013.jpg,YAT19,images 0/00209_4_6_0_9.5_3306_72321292.jpg,images 0/00209_4_6_0_9.5_3306_72321292.jpg,2dad51f832bd68bb182dfae138e7cc6a3e6899ad9232239672f9579a25faf361,3500,2829,RGB,train
+images/YAT19/0014.jpg,YAT19,images 0/00083_8_56_0_2_206_38388678.jpg,images 0/00083_8_56_0_2_206_38388678.jpg,72f203e334fe75934abec98273cdfe02ce7051995c2e4aa61b5d32bfd555456a,3500,2576,RGB,train
+images/YAT19/0015.jpg,YAT19,images 0/00026_8_56_0_2_182_34982148.jpg,images 0/00026_8_56_0_2_182_34982148.jpg,8609030b52f58589f09fe40ae5f5c2324115dbd7968a2ddf41bbe2e6697b528b,2262,3500,RGB,train
+images/YAT19/0016.jpg,YAT19,images 0/00787_62_127_0_-_18_104125662.jpg,images 0/00787_62_127_0_-_18_104125662.jpg,5a7a2789da4c948140b59f5b1a5f687197d97d33381750ac1597e1505925b5ec,3500,3177,RGB,train
+images/YAT19/0017.jpg,YAT19,images 0/00022_4_6_0_7_2995_67600619.jpg,images 0/00022_4_6_0_7_2995_67600619.jpg,7f891ab7089a94778548e174e574cd8f0746e0a580e77369790d1d1bfa54f0a3,2337,3501,RGB,train
+images/YAT19/0018.jpg,YAT19,images 0/00033_4_6_0_3.2_1654_68478479.jpg,images 0/00033_4_6_0_3.2_1654_68478479.jpg,80894dcae80bd5811d422c8acf503ac11df3b24ee872d961ce2e636594d5f64d,2300,3502,RGB,train
+images/YAT19/0019.jpg,YAT19,images 0/00145_8_56_0_2_255_38393329.jpg,images 0/00145_8_56_0_2_255_38393329.jpg,952f1eb9fe57b8d8f4aac2b085560ab990d566bffbd8c8367a6b75dc2d74bfae,3500,2542,RGB,train
+images/YAT19/0020.jpg,YAT19,images 0/00068_4_542_0_-_11_50460999.jpg,images 0/00068_4_542_0_-_11_50460999.jpg,0c761ce3c1acc57193cc58fb2c46ee93be2c38918986b9f9f320dc6ad60ba7fa,3500,2728,RGB,train
+images/YAT19/0021.jpg,YAT19,images 0/00321_62_1105_0_1.2_2_20087896.jpg,images 0/00321_62_1105_0_1.2_2_20087896.jpg,0f5baef3e2a069f090ce227d36922385f64c71fa925858a2436559b671f7a5f4,3500,2877,RGB,train
+images/YAT19/0022.jpg,YAT19,images 0/00029_48_301_0_-_24_13544578.jpg,images 0/00029_48_301_0_-_24_13544578.jpg,bb16ec2523f322deaa5eba129655176a23bf06aaee83b52400c01145691f5e7f,2757,3444,RGB,train
+images/YAT19/0023.jpg,YAT19,images 0/00249_4_6_0_1.1_11_58082680.jpg,images 0/00249_4_6_0_1.1_11_58082680.jpg,c5c00536f2e8244cefac4e5f4c62180459fb4977ad2f25b4168970a7d2a82a9c,2258,3503,RGB,train
+images/YAT19/0024.jpg,YAT19,images 0/00112_48_301_0_-_15_13545143.jpg,images 0/00112_48_301_0_-_15_13545143.jpg,b998f738a6e53e6814845b775da752aea29e2a6a84213f354d0b41ee5e27427d,2332,3435,RGB,train
+images/YAT19/0025.jpg,YAT19,images 0/00400_62_127_0_-_5_104099266.jpg,images 0/00400_62_127_0_-_5_104099266.jpg,5cfa28c61721ac881397a7a0ef7d1fe8b26933857f3f31292ad6a4d9a1f39297,3500,2995,RGB,train
+images/YAT19/0026.jpg,YAT19,images 0/00039_4_6_0_9.5_3310_72322341.jpg,images 0/00039_4_6_0_9.5_3310_72322341.jpg,f5f2608e71250843324830fcd6395060343d3495fb75a329889f8d896298050c,3500,3061,RGB,train
+images/YAT19/0027.jpg,YAT19,images 0/00548_4_12_0_1.3_29_5531971.jpg,images 0/00548_4_12_0_1.3_29_5531971.jpg,fecce9f4b992e7e3a6aa2180eef18ffc7a803c9d66491bd38b62c4699c121e69,3500,2810,RGB,train
+images/YAT19/0028.jpg,YAT19,images 0/00142_4_6_0_9.6_3379_72337237.jpg,images 0/00142_4_6_0_9.6_3379_72337237.jpg,dde417a8bfaa9e02aba39cc22a4980aeae86105a74a251ad737d005b302c2b17,3500,2956,RGB,train
+images/YAT19/0029.jpg,YAT19,images 0/00869_4_12_0_1.3_52_5529492.jpg,images 0/00869_4_12_0_1.3_52_5529492.jpg,699ec06085d7cd23d5c10575e0ac730f01c549a4b35a73ff0ce0db4626dc908f,3500,2476,RGB,train
+images/YAT19/0030.jpg,YAT19,images 0/00035_4_942_0_-_9_50472607.jpg,images 0/00035_4_942_0_-_9_50472607.jpg,0415d77aa4f440453dea661bdf008930325d55cc93218b6e317510b0a3bee562,3500,2807,RGB,train
+images/YAT19/0031.jpg,YAT19,images 0/00474_62_127_0_-_15_104111221.jpg,images 0/00474_62_127_0_-_15_104111221.jpg,29732d3eb9f2fa5031095ddbd1c843671189670b4668b083b4293c5e95740c27,3500,3052,RGB,train
+images/YAT19/0032.jpg,YAT19,images 0/00053_11_692_0_-_42_6697162.jpg,images 0/00053_11_692_0_-_42_6697162.jpg,05dd788ac002344e62dc6f1bceee01d8db52b240d546be4b928079c957b664c6,2423,3510,RGB,train
+images/YAT19/0033.jpg,YAT19,images 0/00487_4_12_0_1.3_25_5533987.jpg,images 0/00487_4_12_0_1.3_25_5533987.jpg,87c44576a6fa361282871e2550f1619c09d63ec58815de9c3d9a1c297d53e50f,3500,2588,RGB,train
+images/YAT19/0034.jpg,YAT19,images 0/00168_4_12_0_1.3_28_5516140.jpg,images 0/00168_4_12_0_1.3_28_5516140.jpg,c42494be9e9b32df366e8d4d88611d7ad9b9cfd82cfbc65e228d4984bff90713,3500,2801,RGB,train
+images/YAT19/0035.jpg,YAT19,images 0/00225_4_537_0_-_15_5545857.jpg,images 0/00225_4_537_0_-_15_5545857.jpg,99cb6358f6d071e9ef2bab00059d512d1aaf046b39cbbdd0615113543042e223,3500,2874,RGB,train
+images/YAT19/0036.jpg,YAT19,images 0/00672_4_12_0_1.3_28_5516210.jpg,images 0/00672_4_12_0_1.3_28_5516210.jpg,75c7ee7b3bfb11214b9cf2c79393d81322c5182e019b00da34772b1891de7178,3500,2812,RGB,validation
+images/YAT19/0037.jpg,YAT19,images 0/00265_8_56_0_2_171_34983568.jpg,images 0/00265_8_56_0_2_171_34983568.jpg,810f36ae2afdaa70f016a087c8fb05c338849a345dfdaeddddb3e8585d575552,3500,3372,RGB,validation
+images/YAT19/0038.jpg,YAT19,images 0/00035_4_6_0_8_3016_67643917.jpg,images 0/00035_4_6_0_8_3016_67643917.jpg,b0fd6aa43ce9202f93d8263292601786bd7ae63210527981e22da732586847b6,2268,3502,RGB,validation
+images/YAT19/0039.jpg,YAT19,images 0/00011_79_403_0_-_254_29814457.jpg,images 0/00011_79_403_0_-_254_29814457.jpg,fd9a09d9045a83568fb63a636f71d3421e1cfe7bfcf575f18162e35143a7f0f2,2255,3431,RGB,validation
+images/YAT19/0040.jpg,YAT19,images 0/00593_8_56_0_2_190_34986454.jpg,images 0/00593_8_56_0_2_190_34986454.jpg,f8bb88fd3d294944f74fcf5cf818f6790cd1b7f24e9793f065d20f2f2912ce70,3500,3244,RGB,validation
+images/YAT19/0041.jpg,YAT19,images 0/00032_8_56_0_2_196_34983867.jpg,images 0/00032_8_56_0_2_196_34983867.jpg,4d64e2c680eee950576b9b0f575a2534bd6d19e7493ad8d49b599fbe954eae1c,3500,2766,RGB,validation
+images/YAT19/0042.jpg,YAT19,images 0/00167_48_301_0_-_12_13544811.jpg,images 0/00167_48_301_0_-_12_13544811.jpg,7f9ef531e922da81bfe827571853969a793bd85607cca98a9452be0eca80332c,2332,3435,RGB,validation
+images/YAT19/0043.jpg,YAT19,images 0/00065_88_719_0_-_7_23554822.jpg,images 0/00065_88_719_0_-_7_23554822.jpg,240abe4abd42799355834434e2b4888b40991e23ef94b4a27e64cfad51a71d1e,2647,3467,RGB,validation
+images/YAT19/0044.jpg,YAT19,images 0/00136_8_56_0_2_248_38392653.jpg,images 0/00136_8_56_0_2_248_38392653.jpg,52ebfa97f7832401a2cf3df50279c2f715251eee45610ebe4885238519d30e05,3500,2644,RGB,validation
+images/YAT19/0045.jpg,YAT19,images 0/00023_4_6_0_1.3_259_68458529.jpg,images 0/00023_4_6_0_1.3_259_68458529.jpg,04b2c5c7e48854f63e985f8272efdd822b350a57b9e1d90a50f31b63fc401318,3500,2828,RGB,validation
+images/YAT19/0046.jpg,YAT19,images 0/00107_4_542_0_-_13_50461556.jpg,images 0/00107_4_542_0_-_13_50461556.jpg,ba597a19fc6a0f34ad11b866c12ea1af53a6c922d74bd30daefedad0e649b810,3500,2760,RGB,validation
+images/YAT19/0047.jpg,YAT19,images 0/00430_4_6_0_9.6_3377_72336353.jpg,images 0/00430_4_6_0_9.6_3377_72336353.jpg,a90c055c8e3d9439f6e610d74bd8d58c6a8f0f99cddb4d6a8ac3d3a111b80bee,3500,2962,RGB,validation
+images/YAT19/0048.jpg,YAT19,images 0/00568_8_56_0_2_182_34981991.jpg,images 0/00568_8_56_0_2_182_34981991.jpg,aa438e525ea6e7b8220224c7040dff6d75eb784b04be3ed2f8932bb416efa267,2301,3500,RGB,test
+images/YAT19/0049.jpg,YAT19,images 0/00086_62_127_0_-_3_104095671.jpg,images 0/00086_62_127_0_-_3_104095671.jpg,f032095a1ef64ca764779433c5fcbf89cc664b8f54de5d3612981456c96d78c2,3500,2994,RGB,test
+images/YAT19/0050.jpg,YAT19,images 0/00162_4_12_0_1.3_38_5525631.jpg,images 0/00162_4_12_0_1.3_38_5525631.jpg,a8b598136a7046321dc489bc658b49e0fef3dc257f2d3ef13aa9dfc0b307c401,3500,2545,RGB,test
+images/YAT19/0051.jpg,YAT19,images 0/00465_4_6_0_7_2996_67612798.jpg,images 0/00465_4_6_0_7_2996_67612798.jpg,84b8dc133fe3e5e97bc0aabaa695e343aaa44de3d0b7bb0348752c898bcb5260,3500,2933,RGB,test
+images/YAT19/0052.jpg,YAT19,images 0/00065_11_692_0_-_46_6697382.jpg,images 0/00065_11_692_0_-_46_6697382.jpg,11263ab3461700ecca982406ec432050d9b5e20c039cceb40138ba5e507fab37,2257,3511,RGB,test
+images/YAT19/0053.jpg,YAT19,images 0/00926_62_127_0_-_18_104126758.jpg,images 0/00926_62_127_0_-_18_104126758.jpg,83629e35cc788eaf0ef04816685f9f427f2edb658cdefd11a8839e7a7242ee00,2187,3508,RGB,test
+images/YAT19/0054.jpg,YAT19,images 0/00229_8_56_0_2_171_34983698.jpg,images 0/00229_8_56_0_2_171_34983698.jpg,4bde1d09cd82642c880bf65a22d35d41e9e55b820ecca111a715494e3ecb6e89,3500,3447,RGB,test
+images/YAT19/0055.jpg,YAT19,images 0/00089_62_127_0_-_4_104095917.jpg,images 0/00089_62_127_0_-_4_104095917.jpg,32aed4a6e1ca36b2a1e7e254b405bcd3d89ff808fae28904ffdf11056b1b4beb,2272,3510,RGB,test
+images/YAT19/0056.jpg,YAT19,images 0/00024_72_196_0_-_41_22861501.jpg,images 0/00024_72_196_0_-_41_22861501.jpg,b0a151a4b5f965e6168076f5102c3a2f64310f6ea4e396a0db9100c848ab572e,3500,2856,RGB,test
+images/YAT19/0057.jpg,YAT19,images 0/00044_62_127_0_-_13_104104148.jpg,images 0/00044_62_127_0_-_13_104104148.jpg,b9f96ee48b9802029e772b58cc0e5e1d1b7877c0f6355d2d3196e3674e323202,3500,3067,RGB,test
+images/YAT19/0058.jpg,YAT19,images 0/00150_48_301_0_-_15_13545018.jpg,images 0/00150_48_301_0_-_15_13545018.jpg,c8e837011553bdf52239b75055661cfce7c03e85ad13a49be82c514838e4426d,2332,3435,RGB,test
+images/YAT19/0059.jpg,YAT19,images 0/00166_4_6_0_1.2_122_58091148.jpg,images 0/00166_4_6_0_1.2_122_58091148.jpg,2f0c656a44a80a7801f5b414977ba8ad950dc9741ee296a79893d7049eb38f28,2249,2660,RGB,test
+images/Peter/0000.jpg,Peter,images/5_98.jpg,images/5_98.jpg,74d8e27fd5d1a8c25040feb4a1f8cf4b83270183fb73073e492716fe0c4861ba,2592,3888,RGB,train
+images/Peter/0001.jpg,Peter,images/49_2.jpg,images/49_2.jpg,576c72ec00ad4641a1b53a2ad56b5a7a4f72865b5e9660ca650f4c019114cbf4,1272,1580,RGB,validation
+images/Peter/0002.jpg,Peter,images/15_8.jpg,images/15_8.jpg,ee5d4787acbaa9142718904a07cdde90fb5032bcbac8e3defad9968d13deae52,5157,3254,RGB,train
+images/Peter/0003.jpg,Peter,images/38_26.jpg,images/38_26.jpg,814e6a8d135076cf6c875038bbbfe786c491832d76b916485940e250431e676e,2592,3888,RGB,train
+images/Peter/0004.jpg,Peter,images/12_11.jpg,images/12_11.jpg,bf3c7d248bd16e9e20295a950975487fb9f82b593355b4aaef0b98e274c3252a,3187,3617,RGB,train
+images/Peter/0005.jpg,Peter,images/26_5.jpg,images/26_5.jpg,90a4fd3ccf55539ac8c730baf9530ba09666433b2b8c546040ddac848d53afcf,2592,3888,RGB,train
+images/Peter/0006.jpg,Peter,images/20_4.jpg,images/20_4.jpg,87688de2b23efd5305dd5dd848fab392ddccac2cdc6e70576df3dfa264937f8c,2592,3888,RGB,train
+images/Peter/0007.jpg,Peter,images/28_5.jpg,images/28_5.jpg,c14e1ae16e0c4231dfbe87cb39ee9ebcd3b5630941b16a4015f89f526af053ce,3527,3952,RGB,train
+images/Peter/0008.jpg,Peter,images/27_42.jpg,images/27_42.jpg,2ab4054d6846deef54cb63825064aebc09ea9895484e987d87a2cc95e6a18438,2592,3888,RGB,train
+images/Peter/0009.jpg,Peter,images/44_2.jpg,images/44_2.jpg,893892f47ea65ac46888a3c61de84853710025382450494ee68d23aa1d6b7cea,1967,2450,RGB,test
+images/Peter/0010.jpg,Peter,images/0_13.jpg,images/0_13.jpg,e9186a584d80687def38983fe1b2a9e7e36e1f7caac3e9c5baabfb620551da61,3574,4488,RGB,train
+images/Peter/0011.jpg,Peter,images/5_56.jpg,images/5_56.jpg,f5d0ce67841513f857f2ff34e5f45742b95f5cafa8748c25f4f4d44789b89b33,2578,3356,RGB,train
+images/Peter/0012.jpg,Peter,images/26_10.jpg,images/26_10.jpg,4cd832f8e51843c3b9bebd9244b192cf460ba4787c0b732f3f23c63f72b7000c,2979,2535,RGB,train
+images/Peter/0013.jpg,Peter,images/9_25.jpg,images/9_25.jpg,ff35df7c21e2630f502be249386591fdc9a6428dca181d82b90abfba2fd7b698,3298,5080,RGB,validation
+images/Peter/0014.jpg,Peter,images/1_19.jpg,images/1_19.jpg,ad6e193476bb76af9b71ae80825151273b7c7b927e2badff4c6562ea1c2e0cef,4362,6173,RGB,train
+images/Peter/0015.jpg,Peter,images/0_7.jpg,images/0_7.jpg,9cae594c90da15adf90c80d7c74231ad7db5b2c4518e19caa8f230eb4f25af39,3574,4267,RGB,train
+images/Peter/0016.jpg,Peter,images/27_6.jpg,images/27_6.jpg,4230186b04edae90221c1742eafb5e57cecfe9937c7592ddc90a31e4d2244a7c,2592,3438,RGB,train
+images/Peter/0017.jpg,Peter,images/38_22.jpg,images/38_22.jpg,b5185c5669e433fbde753565aa1034eb4a57673dc486e59c768cdf90be6477e4,4047,5716,RGB,train
+images/Peter/0018.jpg,Peter,images/1_4.jpg,images/1_4.jpg,7b935e650feda83b13c5e483ada3222defebd912fbc42a90482a18ee6de7117d,4283,6110,RGB,train
+images/Peter/0019.jpg,Peter,images/4_30.jpg,images/4_30.jpg,af2a90bdfb1f162fdca1c34e421b4aebe1204391c1ec837b0270031947c8ceaa,2592,3261,RGB,train
+images/Peter/0020.jpg,Peter,images/25_31.jpg,images/25_31.jpg,9f585bf063624d8b7019c95f2a463f0ee974dfb6ae304c6f2c27769461386f59,2592,3246,RGB,train
+images/Peter/0021.jpg,Peter,images/4_21.jpg,images/4_21.jpg,86121c6f004909c320982c04218022c67b8fd06c786558d435b448233986a780,2592,3189,RGB,train
+images/Peter/0022.jpg,Peter,images/26_38.jpg,images/26_38.jpg,c663b8a43c9632bc4573597aefc55f1ad8aa5d252295f35d836ad57809e4d4d4,2592,3402,RGB,train
+images/Peter/0023.jpg,Peter,images/1_3.jpg,images/1_3.jpg,2f0ddfb84cee29e97631d7ac056fa9698f9f152a7d555e2804dc245a8e8f9f3e,4283,6110,RGB,train
+images/Peter/0024.jpg,Peter,images/37_5.jpg,images/37_5.jpg,07a38b1eed092e7618fda7befebed856a4340958a4d612f7ed890e39a55c6c2d,2592,3448,RGB,validation
+images/Peter/0025.jpg,Peter,images/13_2.jpg,images/13_2.jpg,adccfcd05eb7935202520c795a87ad6668553a397a04dc38e2d41f3c71df0587,2592,3276,RGB,train
+images/Peter/0026.jpg,Peter,images/5_71.jpg,images/5_71.jpg,31ab2785f2b96776f082e964314a7da89c31322eb49a3e65512a03560c4adf33,2592,3888,RGB,validation
+images/Peter/0027.jpg,Peter,images/26_31.jpg,images/26_31.jpg,9396402424ef88db14128a731a3ddc1a6d114b1a39d12d740bb6659e93ae0fe2,2592,3888,RGB,train
+images/Peter/0028.jpg,Peter,images/9_35.jpg,images/9_35.jpg,9b8580f56a27041ad58ffc14e80a2c150dec315174df0aacb79c260f4a83ae78,3517,5210,RGB,train
+images/Peter/0029.jpg,Peter,images/5_107.jpg,images/5_107.jpg,5f84140405216ebf3d8397155b840cefffc61afb61f0c521885b57867a0231f3,2641,3465,RGB,validation
+images/Peter/0030.jpg,Peter,images/20_2.jpg,images/20_2.jpg,8cdfecce21e16217af50d1ea5165c7b065e9a4f939fd1d913306d75d3525265f,2592,3888,RGB,train
+images/Peter/0031.jpg,Peter,images/29_3.jpg,images/29_3.jpg,f51229d7f12536c1b0d08b5e264bccc19a33bedb1539fb11b6abc60b618c9eeb,2592,3888,RGB,train
+images/Peter/0032.jpg,Peter,images/8_3.jpg,images/8_3.jpg,a7035fbdc4f911d6101f21e5653600f494320c6a37bf6c3178b591ed58a31ac1,3338,3669,RGB,train
+images/Peter/0033.jpg,Peter,images/26_19.jpg,images/26_19.jpg,829345aa2716fef2820efa8d89760349ad497d952e438eef7e7278b9768782c8,2592,3228,RGB,train
+images/Peter/0034.jpg,Peter,images/0_29.jpg,images/0_29.jpg,e83c40dac2d88665d0ca3039f7754a219a5f9644b35fde1c3bfbb6b8d4babac9,3748,4472,RGB,train
+images/Peter/0035.jpg,Peter,images/5_52.jpg,images/5_52.jpg,6c41ad97318db6a7fc54df02a81a8c80175280c12ed15d4d2bf443059da26dc4,2592,3357,RGB,train
+images/Peter/0036.jpg,Peter,images/27_30.jpg,images/27_30.jpg,47afb840451712dd9a1a098b31caa7caf966f67de293d6063fd229d0cb9c558f,3240,2593,RGB,train
+images/Peter/0037.jpg,Peter,images/13_12.jpg,images/13_12.jpg,0a3e2fd267f78c39d12ea64121379582f4b7f6a365f79bacf5b30a817ce28ef8,2592,3339,RGB,train
+images/Peter/0038.jpg,Peter,images/25_57.jpg,images/25_57.jpg,5e1b6e413b3b17603f13e226acd03a3f0b16825bfd6abd8f6f34505165734de4,2592,3240,RGB,validation
+images/Peter/0039.jpg,Peter,images/25_2.jpg,images/25_2.jpg,da99c37badbcbf34677c8e1c7aaf7ee73d0a53bf36500555fd37dff07a077e90,3433,5291,RGB,train
+images/Peter/0040.jpg,Peter,images/43_1.jpg,images/43_1.jpg,6f182c16cf57c8ae9951208dbe88378106a401c2f34e0b9ff67bfffde4fb57b9,1920,2560,RGB,test
+images/Peter/0041.jpg,Peter,images/44_10.jpg,images/44_10.jpg,ac58a67e8102a1ec88eb60fac8c030060ebf6f8497ff4c66d339181dc6456cda,1940,2477,RGB,test
+images/Peter/0042.jpg,Peter,images/4_7.jpg,images/4_7.jpg,469fcb32f2a2f126c3b8cf03f656775be0e3317461b77586a4af5ef0c0c2df00,2592,3240,RGB,train
+images/Peter/0043.jpg,Peter,images/48_24.jpg,images/48_24.jpg,793ae1cc3c80744dc4d5fc672251ecfee55fe9239403117b8deecc8c0908b304,1758,2406,RGB,test
+images/Peter/0044.jpg,Peter,images/38_2.jpg,images/38_2.jpg,56f3d82de13d1b844713423a20545dbb2db64d694600799e03793d34a4636c20,4062,5716,RGB,train
+images/Peter/0045.jpg,Peter,images/0_11.jpg,images/0_11.jpg,61c537b973fb2f89633a7e9692296c60c2f20aa87a4f2a5634985e389723c5f0,3574,4488,RGB,train
+images/Peter/0046.jpg,Peter,images/16_3.jpg,images/16_3.jpg,f3da1e58560f5323c7b9a720782d4827c5434128ad10ee70c6511397ee282893,4015,5811,RGB,train
+images/Peter/0047.jpg,Peter,images/12_5.jpg,images/12_5.jpg,52e7eb0c2ce028bb3d5c231699954361b0ab61890bd7352a6add8c0c7fd43a33,5495,3591,RGB,train
+images/Peter/0048.jpg,Peter,images/27_34.jpg,images/27_34.jpg,9757aed87f72ea89836f172e0606b5f38412e3679615971ea734aa2ce6635cf0,2592,3888,RGB,train
+images/Peter/0049.jpg,Peter,images/26_47.jpg,images/26_47.jpg,5caca1ff23feb8007baac0435a4109b99ded3632cd416a8824adb71275520fa4,3162,2592,RGB,validation
+images/Peter/0050.jpg,Peter,images/27_52.jpg,images/27_52.jpg,a437c942e438c345182b96db05a82fad2d9a5ce0819c3832878cd005242a4d75,2592,3890,RGB,train
+images/Peter/0051.jpg,Peter,images/27_35.jpg,images/27_35.jpg,e6c654e3683abaae42f00fc71e15d431557c57bcb58a7d86c3f95a740273b144,2592,3889,RGB,train
+images/Peter/0052.jpg,Peter,images/21_1.jpg,images/21_1.jpg,86230ff7c0fb1c6c4835f4c0e25bb3a3d1cd27114939ecbdafac1dc23e3497fe,3255,5223,RGB,train
+images/Peter/0053.jpg,Peter,images/24_38.jpg,images/24_38.jpg,1d2969f72f67aa85b6353e05dcfab9779f428b1715c0e38defb22ab032a5198f,2868,3711,RGB,train
+images/Peter/0054.jpg,Peter,images/28_6.jpg,images/28_6.jpg,0e99557d195229e32b8c101c08fb3da2f3fd051eb4dde2a1c9cce5384275b19b,6881,4031,RGB,train
+images/Peter/0055.jpg,Peter,images/26_7.jpg,images/26_7.jpg,420235e55bc718b9d06f4a4d65923e7755165551c92e2c12a7b74f5646595dcd,2592,3891,RGB,test
+images/Peter/0056.jpg,Peter,images/12_3.jpg,images/12_3.jpg,32744aacf316127e3bd7fb2987c8a79087b934892c7ecb7e03d0a41c9db11ac0,5560,3510,RGB,train
+images/Peter/0057.jpg,Peter,images/29_5.jpg,images/29_5.jpg,0aa978f326470f09e984187cf1762bfe2a49637236eb9022d34c2e6298418697,2592,3888,RGB,train
+images/Peter/0058.jpg,Peter,images/39_9.jpg,images/39_9.jpg,3d5a3a1962ffe4207853eea34f07528ed3e15e11dccd0a761cc223e1da262b6c,3195,5429,RGB,train
+images/Peter/0059.jpg,Peter,images/9_31.jpg,images/9_31.jpg,fd6f567c5bdff6e0677a64669566d4f1d9d1894b09bfb1c2c4d0abd912e92b77,6500,5128,RGB,train
+images/School/0000.jpg,School,images/81_774.JPG,images/81_774.JPG,1fe4c0c1728b54b42f25a4c60a20652333532d60f0b576b10d2e600118127210,4032,3024,RGB,train
+images/School/0001.jpg,School,images/96_968.jpg,images/96_968.jpg,53ccf9c32f905eb1f14f13945675057fc85dd55f2ea9e5bf8345e657eda38e19,4000,3000,RGB,train
+images/School/0002.jpg,School,images/80_762.jpg,images/80_762.jpg,b8effe618d5af5634189e8010d46e00b94005974d931956512bc0f2255c03d4d,4032,1960,RGB,train
+images/School/0003.jpg,School,images/2488.jpg,images/2488.jpg,d6972e2dadc6c330c6a2f2d23cc84c74d25a025582960ccaa1d5c3503cd760d9,4000,3000,RGB,test
+images/School/0004.jpg,School,images/2294.jpg,images/2294.jpg,17fb062f6c2adc35c68aafb8651c8082a8e994cabb5b3f31363b95104fd2095a,4000,3000,RGB,train
+images/School/0005.jpg,School,images/42_415.jpg,images/42_415.jpg,4445425c9050d02e84198d092b1fe580a225ade30caccb659c5cb101ace2b6d4,4032,1960,RGB,train
+images/School/0006.jpg,School,images/32_319.JPG,images/32_319.JPG,2d897f03328e89234c5e7b5ef9ccfa3ab527f722f3018e2ebfb7f87fcd2dfed7,4032,3024,RGB,train
+images/School/0007.jpg,School,images/2819.jpg,images/2819.jpg,67a6236b54597dba6b44235cd7248806546ea71424783b5ac2b2f94e382cab1a,4000,3000,RGB,test
+images/School/0008.jpg,School,images/50_510.JPG,images/50_510.JPG,436c75713848895f35ae9c5802375cc30926aa8cb58e0ade9bb2d7d3124500b7,4032,3024,RGB,train
+images/School/0009.jpg,School,images/16_180.jpg,images/16_180.jpg,f0217e3837d7e8cee2d801742f1661e15c5f5d01dc8f22087c3804ab2f0b6ec1,4032,1960,RGB,train
+images/School/0010.jpg,School,images/59_580.JPG,images/59_580.JPG,9c4124a90dc11b057408a76211cbdd1589bd344fefbaa0be9b0a4f2c4c6a1f80,4032,3024,RGB,train
+images/School/0011.jpg,School,images/105_1041.JPG,images/105_1041.JPG,7d8f970a7d53a2b35f0e6a9722d902be4d5251efba78b3f1aa813495c3ec2429,4032,3024,RGB,train
+images/School/0012.jpg,School,images/ru_hw2022_19_IMG_6480.JPG,images/ru_hw2022_19_IMG_6480.JPG,d13211ddc51dc0df5af11e872f8374064b9b217dd0efd5db30a53ca2303145e9,4032,3024,RGB,train
+images/School/0013.jpg,School,images/2433.jpg,images/2433.jpg,c059909e281816070205c3fb0ad458fdb6e6541817d4c0d26b26545d5eaa7260,4000,3000,RGB,train
+images/School/0014.jpg,School,images/91_886.jpg,images/91_886.jpg,6d4f7adfe83b89a1cc01892e607421948ab663d494bd926cd9cd31e62ddfaa67,4000,3000,RGB,train
+images/School/0015.jpg,School,images/1_21.JPG,images/1_21.JPG,552185b0d0b114b6121423a471d14beca33a270f1fb66dfcb8290bdea043ce88,4032,3024,RGB,train
+images/School/0016.jpg,School,images/28_273.JPG,images/28_273.JPG,eca8c5b57e5825a8419574fa8fa1e14ac1299d6cbb9c805a7e55039e831baca9,4032,3024,RGB,train
+images/School/0017.jpg,School,images/69_679.JPG,images/69_679.JPG,9aadc7cdc71c72e14fd91c7d6973e78248e0440dd2a7049b8ddef57979a50ca8,4032,3024,RGB,train
+images/School/0018.jpg,School,images/82_793.JPG,images/82_793.JPG,74c85e5d3fc1fccbe2ffb0f854dbc4a0a8404c00dbb5af61d561a121d53de4af,3024,4032,RGB,train
+images/School/0019.jpg,School,images/14_161.jpg,images/14_161.jpg,25cd485c5dad3121d8dfb5cc4e354333c4b3a710bf5e0797c9187a3c9ca56198,4000,3000,RGB,train
+images/School/0020.jpg,School,images/3_47.JPG,images/3_47.JPG,e2b4001217000326b2d776788189148cfae3342dc2ff526689f2328d069eac1a,4032,3024,RGB,train
+images/School/0021.jpg,School,images/2787.jpg,images/2787.jpg,849936b68d6c8a12e0fb1ead83a3efd46011cba79bb2f1ae03b1dd6a60a51ee1,4000,3000,RGB,validation
+images/School/0022.jpg,School,images/2910.jpg,images/2910.jpg,16ab673c3d6842e6d11d9c55aaf2eb567296fb7bb712f90717b49ad1cea78642,4000,3000,RGB,test
+images/School/0023.jpg,School,images/87_858.JPG,images/87_858.JPG,ef5284f2191e1eac15ccd3c8833db7030cd1ce206b449f4243fcf5225c3261af,3024,4032,RGB,train
+images/School/0024.jpg,School,images/2541.jpg,images/2541.jpg,5ad3e81ace8d4cf25b3c297f1a0c8f6a410b89786aa74b4b8d35ecf97d6eea6b,4000,3000,RGB,train
+images/School/0025.jpg,School,images/2698.jpg,images/2698.jpg,31926dfbcb0ac681005468c69bf4b5850b4742a080696795b222682e8ad67511,4000,3000,RGB,validation
+images/School/0026.jpg,School,images/2890.jpg,images/2890.jpg,5dc33363aaf336dde6ceea2e201fbb8fef48089d4be738857fa9598a9d575a24,4000,3000,RGB,train
+images/School/0027.jpg,School,images/2774.jpg,images/2774.jpg,81f1ee2a7b7397d5a8f82b69909dcef1e143f496a7699577f4b40234c00a3a66,4000,3000,RGB,validation
+images/School/0028.jpg,School,images/21_221.JPG,images/21_221.JPG,fd9fc41bc633c795f919bbf13216cb8a7b46d22aba362d4d82d1005d832d728e,3024,4032,RGB,train
+images/School/0029.jpg,School,images/87_838.JPG,images/87_838.JPG,f88228ea1a74ddb6a456f8ee7ad3bbfb222bdc5ab619ad9d91f6f3faf94e574f,3024,4032,RGB,train
+images/School/0030.jpg,School,images/22_236.JPG,images/22_236.JPG,d0866f7872f5aea79912ea60d92ad92a01b07a4df63c120997062bed5d4852f8,3024,4032,RGB,train
+images/School/0031.jpg,School,images/2827.jpg,images/2827.jpg,d0d1ad3ce5e6ea8400c64ee6e2d6e101f5fd5fb3eb999eb1a7318ab57aac9a6c,4000,3000,RGB,test
+images/School/0032.jpg,School,images/48_479.JPG,images/48_479.JPG,01120a9967348435cd83b4a32cd75ec07f1b520debbd7a31671d621bbe0c6440,4032,3024,RGB,train
+images/School/0033.jpg,School,images/42_420.jpg,images/42_420.jpg,cd49528ca03c2e1a7dfbd79bf03f3594568f741ff224587289d708c95f979e30,4032,1960,RGB,train
+images/School/0034.jpg,School,images/2347.jpg,images/2347.jpg,1b7d8a3366bd63d5565855ef87c81d17f39bde107934950e8023a773f0859d0b,4000,3000,RGB,train
+images/School/0035.jpg,School,images/ru_hw2022_8_IMG_7409.JPG,images/ru_hw2022_8_IMG_7409.JPG,d87ce6776590dde5967efd85fb5e750032b655edae72e1f62d3c90ac380af792,4032,3024,RGB,train
+images/School/0036.jpg,School,images/2599.jpg,images/2599.jpg,fe70395c309ca6a6eff587815842290f04afae647a814e36228b4f7a7db399a9,4000,3000,RGB,train
+images/School/0037.jpg,School,images/ru_hw2022_29_IMG_6016.JPG,images/ru_hw2022_29_IMG_6016.JPG,34d27c1dfe8cbbe98e6ad1664d98dc4c42c8e0479eb802f99523ca6b0982ef60,4032,3024,RGB,train
+images/School/0038.jpg,School,images/2517.jpg,images/2517.jpg,8aefb06790378241c1d72f7027db8934394fcd6d228a50aba2f5bf84eac41bd9,4000,3000,RGB,train
+images/School/0039.jpg,School,images/73_716.JPG,images/73_716.JPG,33dbd49763acbfa44ba14096cd9a0061963bdc23adf10363e552644cab8a3d53,4032,3024,RGB,train
+images/School/0040.jpg,School,images/2383.jpg,images/2383.jpg,1e22027a5f66142364278a2a95b6450c32bee777b9c49381791cf069f38d169f,4032,3024,RGB,train
+images/School/0041.jpg,School,images/2675.jpg,images/2675.jpg,4ebd20971aa3cf0f557de3a4506e0e1edc49877c012f02f5032b5b17065dbba6,4000,3000,RGB,validation
+images/School/0042.jpg,School,images/2041.jpg,images/2041.jpg,85a61bfdbdda902660b08ae2679c7eeae5d9e236805bbee133b124574bbc4563,4032,3024,RGB,test
+images/School/0043.jpg,School,images/2637.jpg,images/2637.jpg,07daa4f1a7de516a2f6d5f2207a9b865b53b56f488d3c56e5e2ef57b8368d10e,4000,3000,RGB,train
+images/School/0044.jpeg,School,images/40_393.jpeg,images/40_393.jpeg,2ea345dda747661b5bf7b09336212a7dc42c5280548682b338749340b9bfe8aa,4032,3024,RGB,train
+images/School/0045.jpg,School,images/110_1095.jpg,images/110_1095.jpg,1cbcc33cfb3733cba31b51d02492c547a4d4840dd28aace9b635671a0a5f8e9e,4000,3000,RGB,train
+images/School/0046.jpg,School,images/2508.jpg,images/2508.jpg,720b1b4447f7ebb31a1ee697173f8696ee407e4e1a92e924ad9f8fb567f042a0,4000,3000,RGB,train
+images/School/0047.jpg,School,images/2296.jpg,images/2296.jpg,3564bd6617dd77a245b1fc07177bdbc4b821b3c7be1222e93a8c3423f5ad167a,4000,3000,RGB,train
+images/School/0048.jpg,School,images/2796.jpg,images/2796.jpg,9f2a3009eda00e474b62a9bd77182830fb937a1fa76b2f2fb9840a1283f12d4d,4000,3000,RGB,validation
+images/School/0049.jpg,School,images/69_682.JPG,images/69_682.JPG,ba157bc7925fbc62b4f40e1140c1ef62c4440e18a979f78c3564477bb09d7b86,4032,3024,RGB,train
+images/School/0050.jpg,School,images/2232.jpg,images/2232.jpg,c1ea89b894de7726830100d134c54e49c1400628562886a9c3c29e58c69a46e2,4000,3000,RGB,test
+images/School/0051.jpg,School,images/27_265.jpg,images/27_265.jpg,ce91abb706a76f2b615874ec41668e20056ccb1863fc2cc4a19f7b1dc24e91ae,4032,1960,RGB,train
+images/School/0052.jpg,School,images/10_123.jpg,images/10_123.jpg,0ed2efd6a3d971b29a44d59740b9fdcfbf63296cff897019cd73ebc4bc13aea9,4000,3000,RGB,train
+images/School/0053.jpg,School,images/2878.jpg,images/2878.jpg,aea2d0f6d68e50f8848285dcd439a0549e2732d3e5ac2c80567f3a361c6d3ece,4000,3000,RGB,train
+images/School/0054.jpg,School,images/28_269.JPG,images/28_269.JPG,b4c473077882d3b132e7c8f677aa7ca04f2bf083e404935dfff412dd3a7e08de,4032,3024,RGB,train
+images/School/0055.jpg,School,images/4_58.JPG,images/4_58.JPG,34b7567e7c04774cbae1d9793faa3edf6e04295fb3a0d201a486b448f0c93d00,4032,3024,RGB,train
+images/School/0056.jpg,School,images/69_676.JPG,images/69_676.JPG,19999f290f6db17061067bb5ea8c1fe52eab3501b38f6362a2b132038dfec97c,4032,3024,RGB,train
+images/School/0057.jpg,School,images/66_642.JPG,images/66_642.JPG,eb00fd509ee3df4d779dc1d154caabf46b65e4420c48d956c456108a743b7299,4032,3024,RGB,train
+images/School/0058.jpg,School,images/71_705.jpg,images/71_705.jpg,c9e619e77619baf8abe7ff0aeaf41623e6c08a3dabcc2ea09fe4fa67b95b1794,4000,3000,RGB,train
+images/School/0059.jpg,School,images/41_397.JPG,images/41_397.JPG,91e339f1d156d9a9935a0f85fcfb8d5534e34d9cf495ec40dd8262a49df52ed1,4032,3024,RGB,train
+images/OldPrint/0000.png,OldPrint,pages-img-plaintext/321_page_image_002.png,pages-img-plaintext/321_page_image_002.png,0ce38adb7b63209a1d3b21c505217a827c7004bc59819938c9e9e12902740124,1045,1769,RGB,train
+images/OldPrint/0001.png,OldPrint,pages-img-plaintext/315_page_image_024.png,pages-img-plaintext/315_page_image_024.png,5d64004ed0c68b0f67e730e70986331530bf8194d6f90ae3304d15794911349e,586,920,RGB,train
+images/OldPrint/0002.png,OldPrint,pages-img-plaintext/394_page_image_015.png,pages-img-plaintext/394_page_image_015.png,a4f204f8bce34982ced9001c92d3cefcc504c02eeee5549358cf6a93a79780fa,1122,1758,RGB,train
+images/OldPrint/0003.png,OldPrint,pages-img-plaintext/355_page_image_133.png,pages-img-plaintext/355_page_image_133.png,33d0570eec822942115f67c8d5d5a996caa84eec30e958e5b0f66ffa664a4707,1153,1799,RGB,train
+images/OldPrint/0004.png,OldPrint,pages-img-plaintext/316_page_image_025.png,pages-img-plaintext/316_page_image_025.png,3f7e82c5f9882d27667af9f571d3184ae46eb33dc6bbdae5bb8a110a99b62647,586,920,RGB,train
+images/OldPrint/0005.png,OldPrint,pages-img-plaintext/333_page_image_014.png,pages-img-plaintext/333_page_image_014.png,67697e6853072ad876714f5e755159ed7e0fb134b1c9babe54011096a4e98728,1047,1770,RGB,train
+images/OldPrint/0006.png,OldPrint,pages-img-plaintext/374_page_image_029.png,pages-img-plaintext/374_page_image_029.png,a9beeaba1743c31a39ba4897aba7127fb4a55d34c5964f5128ab334777cd39dd,1052,1637,RGB,train
+images/OldPrint/0007.png,OldPrint,pages-img-plaintext/352_page_image_130.png,pages-img-plaintext/352_page_image_130.png,015fbb2b1142f40c4732b5131e88adcc1488bf363116eeafcd73c01339359cb6,1151,1798,RGB,train
+images/OldPrint/0008.png,OldPrint,pages-img-plaintext/389_page_image_010.png,pages-img-plaintext/389_page_image_010.png,ee05a107961b823cdcd996abc3eaa7c0e29e42e72b31b0296854beb899444f74,1122,1758,RGB,train
+images/OldPrint/0009.png,OldPrint,pages-img-plaintext/357_page_image_135.png,pages-img-plaintext/357_page_image_135.png,a323e2ab1842eb4335eaed5c38eb328039dcba11867511828bea4fa30c174f02,1152,1799,RGB,train
+images/OldPrint/0010.png,OldPrint,pages-img-plaintext/349_page_image_127.png,pages-img-plaintext/349_page_image_127.png,b6edd3b45cc808249c9fdf5cee8e9034deb7cb486eed1e9f36966a157f989ad7,1151,1798,RGB,train
+images/OldPrint/0011.png,OldPrint,pages-img-plaintext/364_page_image_019.png,pages-img-plaintext/364_page_image_019.png,2915657b46a8d247800a8e821e78e2ca9b9b493c1153dba441c1cdbb9aa07e67,1053,1639,RGB,train
+images/OldPrint/0012.png,OldPrint,pages-img-plaintext/388_page_image_009.png,pages-img-plaintext/388_page_image_009.png,9762aad9d574f1f03c8a453a3d2599585be1382a1a19bd3fde838f8ad3ec11da,1122,1758,RGB,train
+images/OldPrint/0013.png,OldPrint,pages-img-plaintext/373_page_image_028.png,pages-img-plaintext/373_page_image_028.png,d1234fb31047cd12bcbee914cd26bf9dbb41f012e9c78db32fd6464a784341cb,1051,1637,RGB,train
+images/OldPrint/0014.png,OldPrint,pages-img-plaintext/322_page_image_003.png,pages-img-plaintext/322_page_image_003.png,b703deb24168b0a6b4bcb401ff5ce174a4ac9b7c13fe65d8f2f07612dbbd26e6,1047,1770,RGB,train
+images/OldPrint/0015.png,OldPrint,pages-img-plaintext/391_page_image_012.png,pages-img-plaintext/391_page_image_012.png,bcb5c27ce2a8d89c7325b1572d4fe82cb8d52b748ea73f193b5734564ca08fd6,1122,1758,RGB,train
+images/OldPrint/0016.png,OldPrint,pages-img-plaintext/309_page_image_018.png,pages-img-plaintext/309_page_image_018.png,4f71e00dd6e072a6238de32b1f05c1f6b87679a216b6e6e7170017bcfa0047b5,586,920,RGB,train
+images/OldPrint/0017.png,OldPrint,pages-img-plaintext/317_page_image_026.png,pages-img-plaintext/317_page_image_026.png,5ee5cd59526b37d7420327cb7b1eb9900288621fa3ed074adfb90d8383538618,586,920,RGB,train
+images/OldPrint/0018.png,OldPrint,pages-img-plaintext/345_page_image_123.png,pages-img-plaintext/345_page_image_123.png,6f622473983780a9ce786a1a7a77310d137be1b16e69dbe81ee5b7fd1bf94736,1151,1798,RGB,train
+images/OldPrint/0019.png,OldPrint,pages-img-plaintext/300_page_image_009.png,pages-img-plaintext/300_page_image_009.png,7c17a489f061cf56e34ef340efcd55876836f6b296cc13156954019e6e768f4a,586,920,RGB,train
+images/OldPrint/0020.png,OldPrint,pages-img-plaintext/398_page_image_019.png,pages-img-plaintext/398_page_image_019.png,9f7f801a3f8a5b7b3ce971fdfcb90501cad6aeb4109a2f36f9ec288f35491cc2,1122,1758,RGB,train
+images/OldPrint/0021.png,OldPrint,pages-img-plaintext/351_page_image_129.png,pages-img-plaintext/351_page_image_129.png,a96ccea7532606cf00b9a7871e801cb3f9025a7d01b9c60c2e631fab65f7ddbe,1151,1798,RGB,train
+images/OldPrint/0022.png,OldPrint,pages-img-plaintext/334_page_image_015.png,pages-img-plaintext/334_page_image_015.png,f6688e4f72b954e85f0ec17c6d3ae070fa968da4bf15b42b821172e20cd64f8a,1047,1770,RGB,train
+images/OldPrint/0023.png,OldPrint,pages-img-plaintext/375_page_image_030.png,pages-img-plaintext/375_page_image_030.png,1c332df0517bdf28b056ff0b2a9040d46ef4a0cf3bc3c87fe728e291cf4b16d0,1051,1637,RGB,train
+images/OldPrint/0024.png,OldPrint,pages-img-plaintext/348_page_image_126.png,pages-img-plaintext/348_page_image_126.png,f99a6a0b3cfd9f132f7a6769e16d606057eac3f7f9b2f3fcb7aac41024409e45,1151,1798,RGB,train
+images/OldPrint/0025.png,OldPrint,pages-img-plaintext/330_page_image_011.png,pages-img-plaintext/330_page_image_011.png,23345fbd2cababc7505c0eaf48f2e88b362b19bdb2a2ce9b026b3c4cd35b5858,1045,1769,RGB,train
+images/OldPrint/0026.png,OldPrint,pages-img-plaintext/354_page_image_132.png,pages-img-plaintext/354_page_image_132.png,c76470f0320f30435c02edc49987605a3f612e781654de4cb3850a6e794c6b9a,1152,1799,RGB,train
+images/OldPrint/0027.png,OldPrint,pages-img-plaintext/356_page_image_134.png,pages-img-plaintext/356_page_image_134.png,eb6178dedaf9e4894a4baf968853681564ff8433df582e623bc3ec9c14e8c344,1151,1798,RGB,train
+images/OldPrint/0028.png,OldPrint,pages-img-plaintext/370_page_image_025.png,pages-img-plaintext/370_page_image_025.png,55dec4bba9cf11fb968d1c75d4eb1201397c9ae37ddcb10eacfaa8b374838d3e,1053,1638,RGB,train
+images/OldPrint/0029.png,OldPrint,pages-img-plaintext/359_page_image_137.png,pages-img-plaintext/359_page_image_137.png,bf196fdccdef8aa0edfe1c5bb5bf070f72d87394a43ddbe8ac411671cdf72fab,1151,1798,RGB,train
+images/OldPrint/0030.png,OldPrint,pages-img-plaintext/350_page_image_128.png,pages-img-plaintext/350_page_image_128.png,ecf2602844d7137a9a7c33ed8672dbfad873483b631b3937641a532ae977ab59,1151,1798,RGB,train
+images/OldPrint/0031.png,OldPrint,pages-img-plaintext/399_page_image_020.png,pages-img-plaintext/399_page_image_020.png,e6f33034251646d49c63d537fa149c3eabb92b6016b4704aebaaf9a4a62edbe7,1122,1758,RGB,train
+images/OldPrint/0032.png,OldPrint,pages-img-plaintext/325_page_image_006.png,pages-img-plaintext/325_page_image_006.png,85ed8b0e710b4ee7cc80831e91566b98a517bdca9b091ed28091fa3062426a45,1045,1769,RGB,train
+images/OldPrint/0033.png,OldPrint,pages-img-plaintext/323_page_image_004.png,pages-img-plaintext/323_page_image_004.png,3797b2815525210367470a878ed525331a1223794896735177609d3c700f72b1,1045,1769,RGB,train
+images/OldPrint/0034.png,OldPrint,pages-img-plaintext/310_page_image_019.png,pages-img-plaintext/310_page_image_019.png,51caa2b67e473603f0f428f31e8a95a1cd1e31b2379994bcb52d13af0514ca83,586,920,RGB,train
+images/OldPrint/0035.png,OldPrint,pages-img-plaintext/384_page_image_005.png,pages-img-plaintext/384_page_image_005.png,dc82b20b102499f0161c71fa1c36c30cb951a6476e2701fe0fb7a55b42bdbb92,1122,1758,RGB,train
+images/OldPrint/0036.png,OldPrint,pages-img-plaintext/390_page_image_011.png,pages-img-plaintext/390_page_image_011.png,206d27fda6b8944a71e1813bd6eebba3ae8ef1597917c9c436a9c41447ec77eb,1122,1758,RGB,validation
+images/OldPrint/0037.png,OldPrint,pages-img-plaintext/319_page_image_028.png,pages-img-plaintext/319_page_image_028.png,3659d788a51a6e0f8ff87ee5a11970b54de2c11a2ec8ce6afe5dd116c066bab0,586,920,RGB,validation
+images/OldPrint/0038.png,OldPrint,pages-img-plaintext/379_page_image_034.png,pages-img-plaintext/379_page_image_034.png,ccd5688f85ee1118d01f9f503f01ddf5bacfd6e1fb9e72765be7fedfdfb6f8ad,1051,1637,RGB,validation
+images/OldPrint/0039.png,OldPrint,pages-img-plaintext/396_page_image_017.png,pages-img-plaintext/396_page_image_017.png,e2fbaf2e4c4334945e916e693108c161a1e51dfbc15f621e488f8058a6254354,1133,1766,RGB,validation
+images/OldPrint/0040.png,OldPrint,pages-img-plaintext/395_page_image_016.png,pages-img-plaintext/395_page_image_016.png,8d109b6eb6047fec70c5513e31f426124de4841609f47c0cb9097416ad57ea63,1122,1758,RGB,validation
+images/OldPrint/0041.png,OldPrint,pages-img-plaintext/312_page_image_021.png,pages-img-plaintext/312_page_image_021.png,63ca7456789af988a6c702258b08df8e2555cc94c4d696b5d34ef067553e6017,586,920,RGB,validation
+images/OldPrint/0042.png,OldPrint,pages-img-plaintext/365_page_image_020.png,pages-img-plaintext/365_page_image_020.png,e5470a95b80ebfb0be5e6ba5ef8bb2c8dd44a54a7acf7cf4031874e71d0d237d,1053,1638,RGB,validation
+images/OldPrint/0043.png,OldPrint,pages-img-plaintext/304_page_image_013.png,pages-img-plaintext/304_page_image_013.png,5b3df70a7296bef27c8e058c1d000303bc6c821f7fb6b325c86bac8a9f8e3b5c,586,920,RGB,validation
+images/OldPrint/0044.png,OldPrint,pages-img-plaintext/392_page_image_013.png,pages-img-plaintext/392_page_image_013.png,5fee95a7956134bbfa79f62e104c1fa6d34c2e47b3e8a06a356ea6e41dba4aac,1126,1761,RGB,validation
+images/OldPrint/0045.png,OldPrint,pages-img-plaintext/324_page_image_005.png,pages-img-plaintext/324_page_image_005.png,7ea29589ef8e51f8900c074e44b419f60ab09774edc48152035f32ae528c8f19,1045,1769,RGB,validation
+images/OldPrint/0046.png,OldPrint,pages-img-plaintext/326_page_image_007.png,pages-img-plaintext/326_page_image_007.png,9fafe26422e9618c79e223d20059736d7a7ee8430c8200954f9f391cf9df7eec,1048,1770,RGB,validation
+images/OldPrint/0047.png,OldPrint,pages-img-plaintext/340_page_image_118.png,pages-img-plaintext/340_page_image_118.png,0ec10edf550e366c88f9af7c5ba2340dd7bcaa51acf2c9e3c330419510a5a929,1151,1798,RGB,validation
+images/OldPrint/0048.png,OldPrint,pages-img-plaintext/327_page_image_008.png,pages-img-plaintext/327_page_image_008.png,a6f63d4c12a2942ea39340f1c077cf7697dd8e8f744003ba29f1daaf8bd3838e,1047,1769,RGB,test
+images/OldPrint/0049.png,OldPrint,pages-img-plaintext/382_page_image_003.png,pages-img-plaintext/382_page_image_003.png,c745b5b3853fd7909322b9737cbb0a48f6256fec04a42aacb7c18c334acb599e,1122,1758,RGB,test
+images/OldPrint/0050.png,OldPrint,pages-img-plaintext/360_page_image_015.png,pages-img-plaintext/360_page_image_015.png,c26026eceaf6c4bae6824d3a0c06fcd999946b7cda5b1bbde66571224aae3bca,1051,1637,RGB,test
+images/OldPrint/0051.png,OldPrint,pages-img-plaintext/302_page_image_011.png,pages-img-plaintext/302_page_image_011.png,24397f933f17a1e935a7bbae05920c97a68da282d013e05a802ab44583d176d0,586,920,RGB,test
+images/OldPrint/0052.png,OldPrint,pages-img-plaintext/331_page_image_012.png,pages-img-plaintext/331_page_image_012.png,732a60b85c61b99edc29ea8ea9323a9b8cfddad51b16adee9079525b4ccb4a85,1047,1769,RGB,test
+images/OldPrint/0053.png,OldPrint,pages-img-plaintext/361_page_image_016.png,pages-img-plaintext/361_page_image_016.png,b86385319e6cee0cc5c6510088d4fb811614232a43e9ced8697248d1bf34f158,1051,1637,RGB,test
+images/OldPrint/0054.png,OldPrint,pages-img-plaintext/353_page_image_131.png,pages-img-plaintext/353_page_image_131.png,84888cf43e1fdffcd3557fafdd0f697d3822a2dcc8db975d5cba92cf3dbc13c7,1154,1800,RGB,test
+images/OldPrint/0055.png,OldPrint,pages-img-plaintext/313_page_image_022.png,pages-img-plaintext/313_page_image_022.png,9e4ee442af1f30f3a35f22f7f434d009fabd07abf6b8c9f91d25c8a9c2b2509f,586,920,RGB,test
+images/OldPrint/0056.png,OldPrint,pages-img-plaintext/386_page_image_007.png,pages-img-plaintext/386_page_image_007.png,c99d25aa53bf6bc70126c881a1270dc64ab2763a3889535f4272de1cc3b6e6c7,1122,1758,RGB,test
+images/OldPrint/0057.png,OldPrint,pages-img-plaintext/367_page_image_022.png,pages-img-plaintext/367_page_image_022.png,8b131ed19abc3f361ad7b4053c4d5efd1e1218fa46db830a020fe0b97da184ea,1052,1637,RGB,test
+images/OldPrint/0058.png,OldPrint,pages-img-plaintext/368_page_image_023.png,pages-img-plaintext/368_page_image_023.png,a926bed0eec7231e9d38689d6ac04d3fab8124d69838e4ad864b231cfe99000c,1051,1637,RGB,test
+images/OldPrint/0059.png,OldPrint,pages-img-plaintext/318_page_image_027.png,pages-img-plaintext/318_page_image_027.png,9be4e68893cb56d06a925ff854570e0c759ccdbd665e81945c8e6b09a6a4b9c9,586,920,RGB,test

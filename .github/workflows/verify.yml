@@ -1,0 +1,16 @@
+name: Reproduce pilot
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/verify.py --checksums
+      - run: python scripts/evaluate.py --check-reference
+      - run: python scripts/train.py
+      - run: python scripts/evaluate.py --model work/train/model.npz --check-reference --output work/retrained-evaluation

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "configurations": 16,
+  "seeds": 5,
+  "fits": 80,
+  "test_predictions_checked": 2800,
+  "selected": "E07",
+  "metrics_recomputed_from_csv": true,
+  "validation_selection_recomputed": true,
+  "saved_model_replayed": true,
+  "baseline_replay": {
+    "same_test_predictions": true,
+    "max_probability_difference": 3.3306690738754696e-16
+  },
+  "data_sha256": "8accb64248b009e2abe9d0197f7c8fafa04a101b19b50c9e5c86156a32509697"
+}

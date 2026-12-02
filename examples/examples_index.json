@@ -1,0 +1,22 @@
+{
+  "0": {
+    "file": "example_0.png",
+    "caption": "True YAT19; predicted YAT19; images 0/00568_8_56_0_2_182_34981991.jpg"
+  },
+  "1": {
+    "file": "example_1.png",
+    "caption": "True Peter; predicted YAT19; images/43_1.jpg"
+  },
+  "2": {
+    "file": "example_2.png",
+    "caption": "True Peter; predicted Peter; images/44_2.jpg"
+  },
+  "3": {
+    "file": "example_3.png",
+    "caption": "True School; predicted School; images/2488.jpg"
+  },
+  "4": {
+    "file": "example_4.png",
+    "caption": "True OldPrint; predicted OldPrint; pages-img-plaintext/327_page_image_008.png"
+  }
+}

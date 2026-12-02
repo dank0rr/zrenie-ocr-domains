@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "task": "page_source_classification",
+  "correct": 34,
+  "total": 35,
+  "test": {
+    "accuracy": 0.9714285714285714,
+    "macro_f1": 0.9622222222222223,
+    "balanced_accuracy": 0.95,
+    "log_loss": 0.993615300421956,
+    "brier": 0.05821913928952189,
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12
+      ]
+    ],
+    "per_class": {
+      "YAT19": {
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1": 0.9600000000000001,
+        "support": 12
+      },
+      "Peter": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.888888888888889,
+        "support": 5
+      },
+      "School": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "OldPrint": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      }
+    }
+  },
+  "majority_baseline": {
+    "accuracy": 0.17142857142857143,
+    "macro_f1": 0.07317073170731707,
+    "balanced_accuracy": 0.25,
+    "log_loss": 28.617843298640278,
+    "brier": 1.6571428571428573,
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0
+      ]
+    ],
+    "per_class": {
+      "YAT19": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 12
+      },
+      "Peter": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      },
+      "School": {
+        "precision": 0.17142857142857143,
+        "recall": 1.0,
+        "f1": 0.2926829268292683,
+        "support": 6
+      },
+      "OldPrint": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 12
+      }
+    }
+  },
+  "accuracy_wilson_95": [
+    0.8546691276638632,
+    0.9949385081445556
+  ],
+  "model_sha256": "1cced5b65d67b389841e2011b9594dfa1d70616f860e33d8ac2664b216ead824",
+  "data_sha256": "8accb64248b009e2abe9d0197f7c8fafa04a101b19b50c9e5c86156a32509697",
+  "manifest_sha256": "ec160262875a254e3e6f13ff9fc9e3eeabd36ef7753d9dd96c9ab21298d65cb8",
+  "class_order": [
+    "YAT19",
+    "Peter",
+    "School",
+    "OldPrint"
+  ],
+  "reference_check": {
+    "reference_predictions_match": true,
+    "max_probability_difference": 0.0
+  },
+  "independent_new_holdout": false,
+  "images_redecoded_this_run": false,
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.26300-SP0"
+  }
+}
